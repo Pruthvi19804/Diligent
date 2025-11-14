@@ -1,0 +1,101 @@
+seller_id,seller_name,contact_email,city,join_date
+1,"Rodriguez, Figueroa and Sanchez",jillrhodes@example.net,New Roberttown,2021-05-02
+2,Wagner Inc,jennifermiles@example.com,South Bridget,2024-11-29
+3,Blake and Sons,jpeterson@example.org,Curtisfurt,2021-05-07
+4,Munoz-Roman,yherrera@example.org,Mariastad,2023-10-02
+5,"Jones, Stanley and Mejia",wyattmichelle@example.com,Shawnstad,2021-09-05
+6,Clark-Adams,lynchgeorge@example.net,East Steven,2022-03-20
+7,"Watts, Robinson and Nguyen",perezantonio@example.com,Adamsborough,2025-06-07
+8,"Walter, Edwards and Rios",pwilkerson@example.com,West Donald,2024-08-04
+9,"Baker, Richards and Hurst",icox@example.net,Daviston,2025-03-04
+10,Burton Ltd,ycarlson@example.com,Riceside,2025-03-03
+11,Frazier Inc,kayla51@example.com,Mooretown,2025-08-20
+12,"Baker, Mason and White",harrellkenneth@example.net,East Nathaniel,2021-09-03
+13,"Sellers, George and Burns",hickmannatasha@example.com,North John,2023-09-14
+14,Miller Group,spenceamanda@example.org,Lake Thomas,2023-08-13
+15,Rose-Obrien,sarahcampos@example.net,Lake Larry,2025-11-04
+16,"Brooks, Lam and Hayes",jeffreymorgan@example.net,New Jeffrey,2021-03-21
+17,"Brown, Jones and Johnson",chad34@example.net,Lewisberg,2024-06-25
+18,"Johnston, Sanchez and Kennedy",glee@example.net,Gomezchester,2023-03-15
+19,"Brown, Valdez and Lucas",powellmatthew@example.org,East James,2023-02-09
+20,White-Ford,ramosmichelle@example.net,North Deniseside,2025-01-17
+21,House and Sons,richardolson@example.com,East Nicholasfurt,2022-03-11
+22,Mitchell-Horton,smoore@example.org,New Jillton,2024-08-09
+23,Williams Group,brianromero@example.org,New Carlosbury,2022-11-19
+24,"Sanchez, Wheeler and Harvey",ksandoval@example.net,Sarahborough,2024-03-19
+25,Allen-Foster,stephen10@example.com,North Amandahaven,2022-03-11
+26,Ibarra-Suarez,justin78@example.net,Cherylhaven,2020-11-26
+27,"Evans, Alvarado and Mcmillan",josephpreston@example.net,West Juan,2021-12-01
+28,Harris-Walters,william40@example.org,Calderonton,2020-11-18
+29,Walsh LLC,joycearnold@example.com,North Charlesberg,2023-08-05
+30,Aguilar-Hernandez,bobbydiaz@example.org,Jasonbury,2024-03-14
+31,Deleon-Henson,vdickson@example.org,Port Francisco,2024-11-12
+32,Keith Inc,jillcook@example.com,West Erik,2024-05-16
+33,Brennan-Garrison,jamessellers@example.com,Loribury,2021-12-24
+34,"Lee, Murphy and Lin",michael86@example.net,Sheilaville,2025-04-02
+35,White-Estes,benjamin96@example.com,Samuelhaven,2021-06-11
+36,"Lee, Williams and Graham",michaeljones@example.net,Cindyville,2024-06-18
+37,Hunter-Estrada,richard48@example.org,South Elizabeth,2022-10-05
+38,"Orr, Gilbert and Turner",torresjason@example.net,Stevenmouth,2024-03-30
+39,"Kennedy, Santana and Flynn",donnacampbell@example.net,Clarencebury,2024-03-25
+40,Drake and Sons,williamstracey@example.net,South Robertshire,2021-11-02
+41,"Cruz, Ross and Hernandez",staffordmichelle@example.org,Robinsonhaven,2023-03-10
+42,"Wright, Charles and Bryant",jcontreras@example.net,Stephaniemouth,2023-12-06
+43,"Mcclain, Simmons and Meadows",vmerritt@example.com,Greenbury,2025-01-24
+44,Cannon-Boyd,joshuajones@example.com,West Matthew,2025-05-01
+45,Taylor and Sons,tbenson@example.org,South Rickside,2023-03-13
+46,Clark Group,lstein@example.net,Port Nicoleshire,2022-10-07
+47,Bender LLC,acastaneda@example.net,South Jeffrey,2023-01-17
+48,Price Ltd,dramsey@example.org,South Brittanytown,2021-04-14
+49,Taylor-Murray,greenmark@example.com,Matthewfurt,2022-04-04
+50,King-Miller,currybrett@example.com,Lake Casey,2025-08-26
+51,Webster and Sons,maryhowell@example.org,South Elizabeth,2023-09-08
+52,Marshall LLC,gary91@example.org,Danieltown,2025-07-06
+53,"Byrd, Rubio and Sanders",charlesvaughn@example.net,North Heidi,2022-05-16
+54,"Burke, Martinez and Riggs",reedross@example.com,New Deborahtown,2025-02-11
+55,Garcia-Yu,bzimmerman@example.org,Christinaside,2024-09-27
+56,Graham-Simon,marcus31@example.com,Sanchezmouth,2023-09-19
+57,"Gray, Johnson and Rosales",tonykelly@example.com,Joshuaview,2023-08-24
+58,"Vaughan, Miller and Cortez",ppeters@example.net,Brewerfort,2023-02-08
+59,Davis and Sons,tholt@example.net,Thomashaven,2022-08-02
+60,"Pierce, Bell and Chavez",john13@example.com,Lake Amandaburgh,2021-10-27
+61,"Washington, Hardy and Bray",tina34@example.org,Harrytown,2024-05-28
+62,Hill Inc,heidi27@example.org,New Justinfort,2023-01-25
+63,Sheppard LLC,ewilson@example.com,Joneston,2021-08-16
+64,"Avery, Miller and Wright",yobrien@example.net,Port Alexandra,2023-02-13
+65,Evans-Chapman,ntorres@example.org,Port Jaredborough,2022-03-10
+66,Moore and Sons,moorericky@example.net,Carterbury,2022-04-22
+67,Warner-Gibson,sandrafrench@example.net,South Danny,2021-12-27
+68,Kerr and Sons,brownlaura@example.net,Scottmouth,2024-04-23
+69,"Powell, Nelson and Fernandez",cmiller@example.com,Cassandratown,2021-04-27
+70,"Huff, Johnston and Sampson",barbara27@example.net,Moonburgh,2025-11-07
+71,Walters-Vasquez,harrisonricky@example.com,Port Eugenechester,2024-05-02
+72,Bates-Morales,gibsonleonard@example.com,Port Richardhaven,2024-12-28
+73,Sandoval PLC,mgutierrez@example.net,Cindyfort,2023-12-29
+74,Harris PLC,sarakim@example.net,Martinezbury,2024-05-31
+75,Pierce-Tran,walkermaureen@example.org,Valentineberg,2023-05-11
+76,"Carter, Thornton and Perry",pbaird@example.com,South James,2023-11-12
+77,"Suarez, Shields and Hill",ymorgan@example.net,Loriport,2024-06-30
+78,"Carpenter, Keller and Grimes",wryan@example.com,Gibsonmouth,2025-03-19
+79,"Allen, Reyes and Chase",vwilliams@example.com,Hughesberg,2023-05-05
+80,Martinez PLC,molly71@example.net,Smithberg,2022-12-01
+81,"Booker, Jones and Harrington",matthew61@example.com,Finleyfort,2025-03-24
+82,Williamson and Sons,wendy16@example.org,South Garrettport,2025-05-20
+83,Nguyen Inc,michael62@example.org,Knightburgh,2021-09-18
+84,Lynch Group,tyleraguilar@example.org,Littlemouth,2022-02-21
+85,Nolan Group,erica21@example.com,Vanessaport,2024-01-23
+86,Vaughn-Bryant,james67@example.org,South Ashley,2023-09-28
+87,"Phillips, Spence and Barrett",alan09@example.net,Wallport,2024-09-29
+88,Lawson LLC,danaoliver@example.net,Lake Colton,2024-01-02
+89,Parker Group,rileyjessica@example.org,Markchester,2021-09-28
+90,Buchanan LLC,maria47@example.com,Lindamouth,2025-09-06
+91,Webster and Sons,zcoffey@example.net,Christopherfurt,2020-12-07
+92,"Martinez, Richardson and Curry",brenda51@example.net,South Angel,2025-04-15
+93,"Murphy, Bishop and Holland",tblankenship@example.net,Wilsonton,2025-08-06
+94,Ferrell-Wilson,paigetaylor@example.com,Ellenside,2022-12-17
+95,"Barber, Mcclure and Pena",rgilbert@example.org,Jeffmouth,2025-08-14
+96,Garcia-Jennings,bruce43@example.org,Davisborough,2024-01-28
+97,"Maddox, Williams and Cook",kristinharris@example.net,New Jason,2025-03-19
+98,Schroeder-Kramer,ramireztracey@example.org,Laurenville,2024-03-03
+99,Anderson LLC,briannasmith@example.com,East Judyhaven,2021-06-07
+100,Alvarez LLC,hayesjeffrey@example.net,Lake Kristahaven,2022-05-17
